@@ -1,0 +1,42 @@
+/*sm*/
+@media screen and (min-width: 640px){
+    
+}
+
+/* md*/
+@media screen and (min-width: 768px){
+
+.grid-container {  
+  width: 80%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1.5fr 1fr;
+  gap: 2rem 3rem;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Location message-form"
+    "Phone  message-form"
+    "Email  message-form"
+    "Community message-form"
+    ". .";
+}
+
+}
+
+/*lg*/
+@media screen and (min-width: 1024px){
+
+}
+
+
+/*XL*/
+@media screen and (min-width: 1280px){
+    
+}
+
+
+/* 2 XL*/
+@media screen and (min-width: 1536px){
+    
+}
