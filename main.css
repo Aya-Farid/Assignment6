@@ -1,0 +1,621 @@
+body {
+  margin: 0;
+  font-family: "Exo 2", sans-serif;
+  background-color: #0b0e13;
+  color: white;
+  padding-top: 5rem;
+}
+a {
+  text-decoration: none;
+}
+
+span,
+a {
+  display: inline-block;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+/*---------------*/
+.nav-container {
+  padding-inline: 10%;
+}
+
+.navbar {
+  background-color: #0b0e13 !important;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #cbfe1c !important;
+}
+.neo-txt {
+  color: #cbfe1c;
+}
+.search {
+  background-color: #cbfe1c;
+  color: #000;
+  font-weight: bold;
+}
+.search:hover {
+  background-color: #91b515;
+}
+#Hero {
+  padding-inline: 5%;
+  padding-bottom: 3rem;
+}
+#our-games {
+  padding-inline: 10%;
+  padding: 3rem 0;
+}
+#our-team {
+  padding-inline: 10%;
+  padding: 3rem 0;
+}
+#we-do{
+  padding-inline: 10%;
+  padding: 3rem 0;
+}
+#contact-us{
+  padding-inline: 10%;
+  padding: 5rem 0;
+  margin-top: 5rem;
+  background-color: #0e131d;
+}
+.Start {
+  background-color: #cbfe1c;
+  color: #000;
+}
+.Start:hover {
+  background-color: #91b515;
+  color: #000;
+}
+.Watch {
+  background-color: transparent;
+  border-color: #cbfe1c;
+  color: #cbfe1c;
+}
+.Watch:hover {
+  background-color: #cbfe1c;
+  color: #000;
+}
+#hero img {
+  width: 80%;
+  border: 3px solid #cbfe1c;
+  border-radius: 20px;
+}
+.badge {
+  position: absolute;
+  bottom: -1rem;
+  left: 5rem;
+  background-color: #0b0e13;
+  border: 1px solid gray;
+  z-index: 99;
+}
+.navbar-brand:hover {
+  color: #cbfe1c;
+}
+/*-------------*/
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: sans-serif;
+}
+.title::before {
+  content: "";
+  display: inline-block;
+  border-style: solid;
+  border-width: 2px 80px 2px 0px;
+  border-color: transparent #cbfe1c transparent transparent;
+}
+
+.title::after {
+  content: "";
+  display: inline-block;
+  border-style: solid;
+  border-width: 2px 0 2px 80px;
+  border-color: transparent transparent transparent #cbfe1c;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  top: auto;
+  bottom: -100px;
+}
+
+.trophy {
+  color: #cbfe1c;
+}
+.arrows button {
+  position: static;
+}
+.arrows {
+  display: flex;
+  justify-content: center;
+  margin-top: 4rem;
+  font-size: 40px;
+}
+.custom-arrow {
+  color: #91b515 !important;
+}
+.custom-arrow:hover {
+  color: #cbfe1c !important;
+}
+.items {
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+}
+.upper {
+  position: absolute;
+  top: -100px;
+  left: 20px;
+  transition: 0.4s;
+}
+.items h5 {
+  position: absolute;
+  bottom: -50px;
+  left: 20px;
+  transition: 0.4s;
+}
+.items:hover .upper {
+  top: 20px;
+}
+.items:hover h5 {
+  bottom: 20px;
+}
+.items:hover img {
+  transform: scale(1.1);
+}
+.items img {
+  transition: 0.4s;
+}
+.items:hover {
+  border: solid 2px #cbfe1c;
+}
+
+/*--cover layer--*/
+.cover {
+    position: absolute;
+    inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(203, 254, 28, 0.8) 0%,
+    rgba(203, 254, 28, 0.4) 30%,
+    rgba(203, 254, 28, 0) 60%
+  );
+
+    opacity: 0;
+    transition: 0.4s;
+    }
+
+.items:hover .cover {
+  opacity: 1;
+}
+
+/*----------*/
+.team {
+    position: relative;
+    overflow: hidden;
+    filter: grayscale(100%) brightness(0.8);
+    transition: filter 1.5s ease;
+    border-radius: 20px;
+}
+
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.1);
+    transform: translateY(0);
+    transition: transform 0.7s ease;
+}
+.team:hover {
+    filter: grayscale(0%);
+}
+.team:hover .overlay {
+    transform: translateY(-100%);
+}
+.line h4 {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 80%;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(90deg);
+}
+.describtion {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    z-index: 999;
+}
+/*--------------*/
+.do-icon{
+    background-color: #1e2939;
+    color: #cbfe1c;
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.do-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    border: 1px solid #1e2939;
+    padding: 4rem ;
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+.do-item-pic{
+    border-radius: 10px;  
+    overflow: hidden;
+}
+.do-item:hover{
+    border: 1px solid #cbfe1c;
+}
+.do-item:hover .do-icon{
+    background-color: #cbfe1c;
+    color: #1e2939;
+}
+.do-item-pic img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/*----------! المثلثات!-----*/
+
+/*  العلوي */
+.top-left{
+    width: 0;
+    height: 0;
+    border-top: 40px solid #cbfe1c;
+    border-right: 40px solid transparent;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    transition: 0.4s;
+}
+
+/*  السفلي */
+.bottom-right{
+    width: 0;
+    height: 0;
+    border-bottom: 40px solid #cbfe1c;
+    border-left: 40px solid transparent;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    transition: 0.4s;
+}
+/*---------*/
+.top-left{
+    transform: translate(-100px,-100px);
+}
+.bottom-right{
+    transform: translate(100px,100px);
+}
+.do-item:hover .top-left,
+.do-item:hover .bottom-right{
+    opacity: 1;
+    transform: translate(0,0);
+}
+/*--------grid--------*/
+
+
+.grid-container {  
+  width: 80%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  gap: 2rem;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "Location"
+    "Phone"
+    "Email"
+    "Community"
+    "message-form";
+}
+
+.Location {
+  grid-area: Location;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #1e2939;
+  padding: 1rem;
+  border-radius: 20px;
+}
+
+.Phone  {
+  grid-area: Phone ; 
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #1e2939;
+  padding: 1rem;
+  border-radius: 20px;
+}
+
+.Email  {
+  grid-area: Email ; 
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #1e2939;
+  padding: 1rem;
+  border-radius: 20px;
+}
+
+.Community {
+  grid-area: Community; 
+  padding: 2rem;
+  border-radius: 20px;
+  background: linear-gradient(
+    135deg,
+    #c0fc2f 0%,
+    #8df057 50%,
+    #1fe071 100%
+);
+
+}
+
+.message-form {
+  grid-area: message-form; 
+  background-color: #1e2939;
+  padding: 2rem;
+  border-radius: 20px;
+}
+/*------------*/
+.form-icon{
+    background-color: #cbfe1c;
+    color: #1e2939;
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+    border-radius: 50%;
+}
+/*------------*/
+.social-links{
+    display: flex;
+    gap: 20px;
+}
+
+.social-links a{
+    width: 60px;
+    height: 60px;
+    background-color: #000;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #cbfe1c;
+    text-decoration: none;
+    font-size: 25px;
+    margin-top: 2rem;
+}
+.social-links a:hover{
+    opacity: 0.8;
+}
+.Community p, .Community h3{
+  color: #000;
+}
+form{
+    text-align: left;
+}
+textarea{
+  font-size: large;
+  width: 100%;
+  height: 10rem;
+  resize: none;
+  border-radius: 10px;
+  border: 1px solid #212832;
+  background-color: #364153;
+  margin: 0.5rem 0;
+
+}
+.fName,
+.lName,
+.mail,
+.plan,
+.goals{
+    display: flex;
+    flex-direction: column;
+    margin-top: 1rem;
+    font-weight:bold ;
+    color: #d1d5dc;
+
+}
+
+input{
+  border-radius: 10px;
+  padding: 1rem;
+  border: 1px solid #212832;
+  background-color: #364153;
+  margin: 0.5rem 0;
+}
+select {
+    height: 50px;
+    border-radius: 5px;
+    margin: 0.5rem 0;
+    text-align: left;
+    border: 1px solid #212832;
+    background-color: #364153;
+}
+input:focus,
+select:focus,
+textarea:focus{
+  border-color: #cbfe1c;
+  outline: none;
+}
+.msg{
+  margin: 2rem 0;
+}
+input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+    
+}
+.checkbox{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.final{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  gap: 5rem;
+}
+.final p{
+  color: gray;
+}
+.social a{
+    background-color: #000;
+    border-radius: 50%;
+    color: #99a1af;
+    text-decoration: none;
+    font-size: 20px;
+    margin-top: 2rem;
+}
+#about-us a{
+  color: #99a1af;
+  text-decoration: none;
+
+}
+#about-us p{
+  color: #99a1af;
+}
+#about-us a:hover{
+  color: #c0fc2f
+
+}
+.hr-line{
+    width: 100%;
+    height: 1px;
+    background-color: #99a1af;
+}
+.footer-line{
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.footer-line::before{
+    content: "";
+    position: absolute;
+    width: 90%;
+    height: 1px;
+    background-color: #99a1af;
+
+}
+.footer-bottom{
+    width: 90%;
+    margin: auto;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/*----animation-----*/
+.row-container {
+    width: 100%;
+    overflow: hidden;
+}
+.row-right img, .row-left img{
+    border-radius:15px;
+}
+.row-right{
+    display: flex;
+
+    animation: scrollLeft 20s linear infinite;
+}
+
+@keyframes scrollLeft{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+}
+
+
+/**/
+.row-left{
+    display: flex;
+
+    animation: scrollRight 20s linear infinite;
+}
+
+@keyframes scrollRight{
+    from{
+        transform: translateX(-50%);
+    }
+    to{
+        transform: translateX(0);
+    }
+}
+.neo-bg{
+    padding: 3rem 0;
+    background:
+    radial-gradient(
+        circle at center,
+        rgba(210, 255, 45, 0.5) 0%,
+        transparent 30%
+    ),
+    #0b0e13;
+}
+/*-----------hero----------*/
+#Hero{
+    position: relative;
+}
+
+.hero-bg-cov{
+    position: absolute;
+    inset: 0;
+    width: 100% !important;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-cover{
+    position: absolute;
+    inset: 0;
+    background-color: black;
+    opacity: 0.7;
+}
